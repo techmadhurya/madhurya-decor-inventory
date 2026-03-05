@@ -1,0 +1,20 @@
+[
+ {
+   "id": 1,
+   "name": "Jhoola",
+   "description": "Wooden Jhoola with rope",
+   "price": 5000,
+   "quantity": 1,
+   "image": "/images/jhoola.jpg",
+   "tags": ["jhoola", "photoBooth"]
+ },
+ {
+   "id": 2,
+   "name": "Round Tables",
+   "description": "Round Tables with Gold Brocade Cloth",
+   "price": 1500,
+   "quantity": 10,
+   "image": "/images/tables.jpg",
+   "tags": ["table", "seating"]
+ }
+]
